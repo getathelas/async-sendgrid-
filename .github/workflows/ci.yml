@@ -15,7 +15,7 @@ on:
 
 jobs:
   ci:
-    runs-on: ubuntu-latest
+    runs-on: athelas-rops-4c8g
     env:
       SENDGRID_API_KEY: SG.test123
     services:
